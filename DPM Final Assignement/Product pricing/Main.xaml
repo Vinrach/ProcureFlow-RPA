@@ -1,0 +1,312 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="824,3479.2" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:um="clr-namespace:UiPath.Mail;assembly=UiPath.Mail.Activities" xmlns:umab="clr-namespace:UiPath.Mail.Activities.Business;assembly=UiPath.Mail.Activities" xmlns:umabh="clr-namespace:UiPath.Mail.Activities.Business.HtmlEditor;assembly=UiPath.Mail.Activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <scg:List x:TypeArguments="x:String" Capacity="48">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Activities.System.Binding</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Word</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>UiPath.Mail</x:String>
+      <x:String>UiPath.Presentations</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>UiPath.Mail.Activities.Business</x:String>
+      <x:String>UiPath.Shared.Activities.ConnectionService.Contracts</x:String>
+      <x:String>UiPath.Mail.Activities</x:String>
+      <x:String>UiPath.Mail.Activities.Utils</x:String>
+      <x:String>UiPath.Mail.Activities.Business.HtmlEditor</x:String>
+    </scg:List>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <scg:List x:TypeArguments="AssemblyReference" Capacity="76">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Mail</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Presentations</AssemblyReference>
+      <AssemblyReference>UiPath.Presentations.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Word</AssemblyReference>
+      <AssemblyReference>UiPath.Word.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>NPOI</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>UiPath.Presentations.Activities.Design</AssemblyReference>
+      <AssemblyReference>UiPath.Word.Activities.Design</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>Microsoft.Win32.Primitives</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>UiPath.Mail.Activities.Design</AssemblyReference>
+    </scg:List>
+  </TextExpression.ReferencesForImplementation>
+  <sap:WorkflowViewStateService.ViewState>
+    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+      <x:Boolean x:Key="ShouldExpandAll">False</x:Boolean>
+    </scg:Dictionary>
+  </sap:WorkflowViewStateService.ViewState>
+  <ueab:SequenceX DisplayName="Single Excel Process Scope" sap:VirtualizedContainerService.HintSize="784,3414.4" sap2010:WorkflowViewState.IdRef="SequenceX_1">
+    <ueab:SequenceX.Variables>
+      <Variable x:TypeArguments="ue:IWorkbookQuickHandle" Default="[new WorkbookQuickHandle(workbookPath:=&quot;Project_Notebook.xlsx&quot;,visible:=True,autoSave:=False,createNew:=True,readOnly:=False,isWorkspace:=True)]" Name="Notes" />
+      <Variable x:TypeArguments="x:String" Default="strPrice" Name="strPrice" />
+      <Variable x:TypeArguments="x:String" Name="AmazonPrice" />
+    </ueab:SequenceX.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <umab:GmailApplicationCard ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" Account="vineethracharla09@gmail.com" DisplayName="Use Gmail" EmailAddress="vineethracharla09@gmail.com" sap:VirtualizedContainerService.HintSize="740.8,688" sap2010:WorkflowViewState.IdRef="GmailApplicationCard_3" Timeout="90" UseConnectionService="False">
+      <umab:GmailApplicationCard.Body>
+        <ActivityAction x:TypeArguments="um:IMailQuickHandle">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="um:IMailQuickHandle" Name="Gmail" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="476.8,506.4" sap2010:WorkflowViewState.IdRef="Sequence_14">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <umab:SendMailX Bcc="{x:Null}" Body="{x:Null}" Cc="{x:Null}" HtmlBodyFromText="{x:Null}" ReplyTo="{x:Null}" Account="[Gmail]" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="433.6,416.8" sap2010:WorkflowViewState.IdRef="SendMailX_3" Importance="Normal" IsDraft="False" MaxBodyDocumentSizeMB="2" Sensitivity="Normal" Subject="Do Price reseaerch and send the total amount in report" To="racharlavineeth6@gmail.com" UseDocumentAsBody="False">
+              <umab:SendMailX.Files>
+                <scg:List x:TypeArguments="InArgument(x:String)" Capacity="1">
+                  <InArgument x:TypeArguments="x:String">[string.Format("{0}\HNU\AIDA course schedule\Digital Process Management\RPA Assignment 2\Products list.xlsx", Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments))]</InArgument>
+                </scg:List>
+              </umab:SendMailX.Files>
+              <umab:SendMailX.HtmlBodyFromFile>
+                <umabh:HtmlContentArgument FilePath=".data/HtmlContent2.html">
+                  <umabh:HtmlContentArgument.RuntimeImages>
+                    <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                  </umabh:HtmlContentArgument.RuntimeImages>
+                  <umabh:HtmlContentArgument.ValueMappings>
+                    <scg:List x:TypeArguments="umabh:HtmlValueMappingBase" Capacity="0" />
+                  </umabh:HtmlContentArgument.ValueMappings>
+                </umabh:HtmlContentArgument>
+              </umab:SendMailX.HtmlBodyFromFile>
+            </umab:SendMailX>
+          </Sequence>
+        </ActivityAction>
+      </umab:GmailApplicationCard.Body>
+      <umab:GmailApplicationCard.ClientId>
+        <InArgument x:TypeArguments="x:String">
+          <Literal x:TypeArguments="x:String" Value="" />
+        </InArgument>
+      </umab:GmailApplicationCard.ClientId>
+      <umab:GmailApplicationCard.ClientSecret>
+        <InArgument x:TypeArguments="x:String">
+          <Literal x:TypeArguments="x:String" Value="" />
+        </InArgument>
+      </umab:GmailApplicationCard.ClientSecret>
+    </umab:GmailApplicationCard>
+    <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" ShowExcelWindow="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="740.8,1868.8" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_2">
+      <ueab:ExcelProcessScopeX.Body>
+        <ActivityAction x:TypeArguments="ui:IExcelProcess">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="707.2,1782.4" sap2010:WorkflowViewState.IdRef="Sequence_7">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="664,1692.8" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_2" ResizeWindow="None" WorkbookPath="[string.Format(&quot;{0}\HNU\AIDA course schedule\Digital Process Management\RPA Assignment 2\Online Price research.xlsx&quot;, Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments))]">
+              <ueab:ExcelApplicationCard.Body>
+                <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                  <ActivityAction.Argument>
+                    <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                  </ActivityAction.Argument>
+                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="630.4,1423.2" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Use Browser Chrome: Amazon.de: Low Prices in Electronics, Books, Sports Equipment &amp; more" sap:VirtualizedContainerService.HintSize="587.2,1333.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="2fcccbe8-8315-49ad-a8b3-bf3e0bf20112" Version="V2">
+                      <uix:NApplicationCard.Body>
+                        <ActivityAction x:TypeArguments="x:Object">
+                          <ActivityAction.Argument>
+                            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                          </ActivityAction.Argument>
+                          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="553.6,1116.8" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                            <sap:WorkflowViewStateService.ViewState>
+                              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                              </scg:Dictionary>
+                            </sap:WorkflowViewStateService.ViewState>
+                            <ueab:ExcelForEachRowX DisplayName="For Each Excel Row" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="510.4,1024" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_1" Range="[Excel.Sheet(&quot;Products&quot;)]" SaveAfterEachRow="False">
+                              <ueab:ExcelForEachRowX.Body>
+                                <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                                  <ActivityAction.Argument1>
+                                    <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="Products" />
+                                  </ActivityAction.Argument1>
+                                  <ActivityAction.Argument2>
+                                    <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                                  </ActivityAction.Argument2>
+                                  <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="476.8,831.2" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                    <sap:WorkflowViewStateService.ViewState>
+                                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                      </scg:Dictionary>
+                                    </sap:WorkflowViewStateService.ViewState>
+                                    <uix:NGoToUrl DisplayName="Go To URL" sap:VirtualizedContainerService.HintSize="433.6,82.4" sap2010:WorkflowViewState.IdRef="NGoToUrl_1" Url="https://www.amazon.de/" Version="V3" />
+                                    <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="None" DisplayName="Type Into 'All'" EmptyFieldMode="None" sap:VirtualizedContainerService.HintSize="433.6,218.4" sap2010:WorkflowViewState.IdRef="NTypeInto_1" ScopeIdentifier="2fcccbe8-8315-49ad-a8b3-bf3e0bf20112" Text="[string.Format(&quot;{0}{1}&quot;, Products.ByField(&quot;Modal&quot;), &quot;[k(enter)]&quot;.ToString)]" Version="V3">
+                                      <uix:NTypeInto.Target>
+                                        <uix:TargetAnchorable BrowserURL="https://www.amazon.de/" CvElementArea="444, 193, 880, 54" CvType="InputBox" DesignTimeRectangle="449, 196, 869, 48" DesignTimeScaleFactor="1.25" ElementType="InputBox" FriendlyName="'INPUT twotabsearchtextb…'" FullSelectorArgument="&lt;webctrl id='twotabsearchtextbox' tag='INPUT' /&gt;" FuzzySelectorArgument="&lt;webctrl id='twotabsearchtextbox' tag='INPUT' type='text' class='nav-input nav-progressive-attribute' aaname='Search Amazon.de' /&gt;" Guid="ef9cb982-c568-4459-b3e7-888150a351c2" InformativeScreenshot="e9991283e2afbe84cf1a5b554d96839b.png" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Amazon.de: Low Prices in Electronics, Books, Sports Equipment &amp;amp; more' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
+                                          <uix:TargetAnchorable.Anchors>
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                              <uix:Target CvElementArea="383, 194, 66, 52" CvType="InputBox" DesignTimeRectangle="398, 199, 24, 41" ElementType="Text" FriendlyName="'All'" FullSelectorArgument="&lt;webctrl id='nav-search-label-id' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl id='nav-search-label-id' tag='SPAN' type='' class='nav-search-label nav-progressive-content' aaname='All' check:innerText='All' /&gt;" SearchSteps="FuzzySelector, CV" />
+                                            </scg:List>
+                                          </uix:TargetAnchorable.Anchors>
+                                        </uix:TargetAnchorable>
+                                      </uix:NTypeInto.Target>
+                                    </uix:NTypeInto>
+                                    <uix:NGetText DisplayName="Get Text 'Results'" sap:VirtualizedContainerService.HintSize="433.6,157.6" sap2010:WorkflowViewState.IdRef="NGetText_4" ScopeIdentifier="2fcccbe8-8315-49ad-a8b3-bf3e0bf20112" TextString="[AmazonPrice]" Version="V3">
+                                      <uix:NGetText.Target>
+                                        <uix:TargetAnchorable BrowserURL="https://www.amazon.de/s?k=pixel+8&amp;crid=167PY5YN3GF3&amp;sprefix=%2Caps%2C165&amp;ref=nb_sb_ss_recent_3_0_recent" CvTextArea="655, 555, 92, 30" CvType="AnyWordGroup" DesignTimeRectangle="667, 548, 62, 44" DesignTimeScaleFactor="1.25" FriendlyName="'729.'" FullSelectorArgument="&lt;webctrl aaname='729' class='a-price-whole' parentid='search' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl class='a-price-whole' parentid='search' tag='SPAN' type='' /&gt;" Guid="5a695851-2899-4c66-aed1-81351e3eed3c" InformativeScreenshot="71d462dd732d84b51a74ecef5444e99a.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Amazon.de : pixel 8' /&gt;" SearchSteps="FuzzySelector, CV" Version="V2" Visibility="Interactive">
+                                          <uix:TargetAnchorable.Anchors>
+                                            <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                              <uix:Target CvTextArea="336, 323, 86, 22" CvTextArgument="Results" CvType="Text" DesignTimeRectangle="338, 320, 84, 31" ElementType="Text" FriendlyName="'Results'" FullSelectorArgument="&lt;webctrl aaname='Results' parentid='search' tag='SPAN' /&gt;" FuzzySelectorArgument="&lt;webctrl aaname='Results' parentid='search' tag='SPAN' type='' class='a-size-medium-plus a-color-base a-text-bold' check:innerText='Results' /&gt;" SearchSteps="FuzzySelector, CV" />
+                                            </scg:List>
+                                          </uix:TargetAnchorable.Anchors>
+                                        </uix:TargetAnchorable>
+                                      </uix:NGetText.Target>
+                                    </uix:NGetText>
+                                    <ueab:WriteCellX Cell="[Products.ByField(&quot;Current Price&quot;)]" DisplayName="Write Cell" sap:VirtualizedContainerService.HintSize="433.6,160" sap2010:WorkflowViewState.IdRef="WriteCellX_2" Value="[AmazonPrice.ToString()]" />
+                                  </Sequence>
+                                </ActivityAction>
+                              </ueab:ExcelForEachRowX.Body>
+                            </ueab:ExcelForEachRowX>
+                          </Sequence>
+                        </ActivityAction>
+                      </uix:NApplicationCard.Body>
+                      <uix:NApplicationCard.TargetApp>
+                        <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" IconBase64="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" InformativeScreenshot="a128a57b93ed0a419aad1af0208f38aa.jpg" Selector="&lt;html app='chrome.exe' title='Amazon.de: Low Prices in Electronics, Books, Sports Equipment &amp;amp; more' /&gt;" Title="Amazon.de: Low Prices in Electronics, Books, Sports Equipment &amp; more" Url="https://www.amazon.de/" />
+                      </uix:NApplicationCard.TargetApp>
+                    </uix:NApplicationCard>
+                  </Sequence>
+                </ActivityAction>
+              </ueab:ExcelApplicationCard.Body>
+            </ueab:ExcelApplicationCard>
+          </Sequence>
+        </ActivityAction>
+      </ueab:ExcelProcessScopeX.Body>
+    </ueab:ExcelProcessScopeX>
+    <umab:GmailApplicationCard ConnectionAccountName="{x:Null}" ConnectionId="{x:Null}" Account="racharlavineeth6@gmail.com" DisplayName="Use Gmail" EmailAddress="racharlavineeth6@gmail.com" sap:VirtualizedContainerService.HintSize="740.8,688" sap2010:WorkflowViewState.IdRef="GmailApplicationCard_2" Timeout="90" UseConnectionService="False">
+      <umab:GmailApplicationCard.Body>
+        <ActivityAction x:TypeArguments="um:IMailQuickHandle">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="um:IMailQuickHandle" Name="Gmail" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="476.8,506.4" sap2010:WorkflowViewState.IdRef="Sequence_13">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <umab:SendMailX Bcc="{x:Null}" Body="{x:Null}" Cc="{x:Null}" HtmlBodyFromText="{x:Null}" ReplyTo="{x:Null}" Account="[Gmail]" DisplayName="Send Email" sap:VirtualizedContainerService.HintSize="433.6,416.8" sap2010:WorkflowViewState.IdRef="SendMailX_2" Importance="Normal" IsDraft="False" MaxBodyDocumentSizeMB="2" Sensitivity="Normal" Subject="Excel for Price research products" To="vineethracharla09@gmail.com" UseDocumentAsBody="False">
+              <umab:SendMailX.Files>
+                <scg:List x:TypeArguments="InArgument(x:String)" Capacity="1">
+                  <InArgument x:TypeArguments="x:String">[string.Format("{0}\HNU\AIDA course schedule\Digital Process Management\RPA Assignment 2\Online Price research.xlsx", Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments))]</InArgument>
+                </scg:List>
+              </umab:SendMailX.Files>
+              <umab:SendMailX.HtmlBodyFromFile>
+                <umabh:HtmlContentArgument FilePath=".data/HtmlContent1.html">
+                  <umabh:HtmlContentArgument.RuntimeImages>
+                    <scg:Dictionary x:TypeArguments="x:String, InArgument(x:String)" />
+                  </umabh:HtmlContentArgument.RuntimeImages>
+                  <umabh:HtmlContentArgument.ValueMappings>
+                    <scg:List x:TypeArguments="umabh:HtmlValueMappingBase" Capacity="0" />
+                  </umabh:HtmlContentArgument.ValueMappings>
+                </umabh:HtmlContentArgument>
+              </umab:SendMailX.HtmlBodyFromFile>
+            </umab:SendMailX>
+          </Sequence>
+        </ActivityAction>
+      </umab:GmailApplicationCard.Body>
+      <umab:GmailApplicationCard.ClientId>
+        <InArgument x:TypeArguments="x:String">
+          <Literal x:TypeArguments="x:String" Value="" />
+        </InArgument>
+      </umab:GmailApplicationCard.ClientId>
+      <umab:GmailApplicationCard.ClientSecret>
+        <InArgument x:TypeArguments="x:String">
+          <Literal x:TypeArguments="x:String" Value="" />
+        </InArgument>
+      </umab:GmailApplicationCard.ClientSecret>
+    </umab:GmailApplicationCard>
+  </ueab:SequenceX>
+</Activity>
